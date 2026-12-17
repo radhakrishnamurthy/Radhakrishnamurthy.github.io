@@ -160,3 +160,9 @@ h2{display:flex;align-items:baseline;gap:14px;margin:0 0 28px;font-size:28px;let
 .shots-empty{margin:0;font-size:13px;color:var(--faint)}
 .shots:not(:empty)+.shots-empty{display:none}
 @media (max-width:860px){.feature{grid-template-columns:1fr}}
+@media (max-width:360px){
+  h1{font-size:30px}
+  .name-row{gap:14px}
+  .avatar{width:56px;height:56px}
+  .avatar-ph{font-size:17px}
+}
